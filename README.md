@@ -84,3 +84,13 @@ Tous les documents demandés pour le rendu papier et numérique ont été intég
     ├── DM1_Feuille_Rendu_Imprimable.html / .pdf / .png  # Feuille de rendu papier A4 imprimable
     └── DM1_Dossier_Complet_Rendu.md                     # Dossier écrit complet intégrant photos, schémas et démonstrations
 ```
+
+---
+
+## Author
+
+Created by **[Juan Ignacio Ramos](https://juanignacioramos.com)** — aspiring aerospace engineer from Montevideo, Uruguay (CPGE MPSI at Lycée Stanislas Cannes, France), Advanced Space Academy Scholar, French BAC Mention Très Bien graduate, MUN Secretary General, and builder of aerospace, civic tech, and software projects.
+
+- Website: [juanignacioramos.com](https://juanignacioramos.com)
+- GitHub: [@ignacioramooos](https://github.com/ignacioramooos)
+- LinkedIn: [linkedin.com/in/juanignacioramos1](https://www.linkedin.com/in/juanignacioramos1/)
